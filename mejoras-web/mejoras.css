@@ -1,0 +1,32 @@
+/* ===== MEJORAS SLINGBAG: pegar AL FINAL del CSS actual, sin borrar nada ===== */
+
+/* 1. Banderas de países: ocupan el lugar más visible y la tienda vende en Argentina */
+.languages{display:none!important}
+
+/* 2. Portada: título, menos espacio vacío */
+[data-store="home-products-featured"] .js-product-table::before{content:"Elegí tu Slingbag";display:block;margin:0 0 24px;text-align:center;font-size:28px;line-height:1.2;font-weight:700;color:#222}
+[data-store="home-products-featured"] .home-prods{margin-top:32px!important;margin-bottom:24px!important}
+
+/* 3. Tarjetas: nombre y precio más legibles */
+.js-item-product .item-name{font-size:14px!important;font-weight:600!important;line-height:1.35!important;color:#222!important}
+.js-item-product .item-price{font-size:18px!important;font-weight:700!important;color:#222!important}
+.js-item-product .item-price-compare{font-size:13px!important;color:#6b6b6b!important}
+.js-item-product .label-line{border:0!important;padding:0!important}
+.js-item-product .product-installments{color:#215b32!important;font-size:13px!important}
+.js-item-product .product-installments span{color:#215b32!important}
+
+/* 4. Verde de marca con contraste suficiente (el mismo del botón de compra) */
+.js-item-product .item-label:not(.label-light),.js-item-product .label-accent{background:#215b32!important;color:#fff!important}
+.js-acknowledge-cookies{background:#215b32!important;color:#fff!important;border-radius:36px!important}
+.footer,.footer a,.footer .footer-title{color:#4d5736!important}
+
+/* 5. Celular */
+@media(max-width:767px){
+  [data-store="home-products-featured"] .js-product-table::before{font-size:22px;margin-bottom:16px}
+  [data-store="home-products-featured"] .home-prods{margin-top:16px!important}
+  .js-item-product .item-price-container .price-compare,.js-item-product .item-price-container .item-price-compare,.js-item-product .item-price-container .item-price{display:block!important;border:0!important;padding:0!important}
+  /* aviso de cookies compacto: hoy tapa los productos */
+  .js-notification-cookie-banner{padding:8px 0!important}
+  .js-notification-cookie-banner .container{display:flex!important;align-items:center;gap:10px;padding:0 12px!important}
+  .js-notification-cookie-banner .container>div{margin:0!important;padding:0!important;font-size:12px!important;line-height:1.35!important;text-align:left}
+}
